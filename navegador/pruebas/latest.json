@@ -1,0 +1,57 @@
+{
+  "version": "0.5.6",
+  "notes": "Navegador de piap 0.5.6-rc1",
+  "pub_date": "2026-12-10T02:49:28Z",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://github.com/piap-io/piap-releases/releases/download/browser-v0.5.6-rc1/piap-browser-0.5.6-rc1-windows-x64-update.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUktaemoyUUdSM1JrTUYzY215d2drem53UEUyejA3Z2FySEFVMnBua2RFejFHZjBrWU04d3RMUllFUG45cG12b1Vwa2xhQzJjTWxJaE5Ga3c4YSt3cUJZWVZGcjQzZFFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODY5NzA5CWZpbGU6TmF2ZWdhZG9yIGRlIHBpYXBfMC41LjZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS42CmV0elMzckNoTXdmb2pGdlA0OWgxTTlVbFFBTHkzQ251L1JGZldVWTV4dThMazRyanhSQTlIc1RsTFRVOS91WXRsRkNXRGt2TE1PR2pGRm9CMnRpd0RnPT0K"
+    }
+  },
+  "engine": {
+    "version": "158.0.4370.61",
+    "windows-x86_64": {
+      "url": "https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/fb04cb1e-4719-4b6d-adbd-c0733f160944/Microsoft.WebView2.FixedVersionRuntime.158.0.4370.61.x64.cab",
+      "size": 438710732,
+      "sha256": "46f5d06fa2d0709513f0e92df5ece1d95acd22b2748bb17385bd35e8b0514567",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUktaemoyUUdSM1o3dzFCMFZFQVV3YWFHZ0xVZmlFditDNHB0YnErT3Y1cnVBQVBSZzh0NU9SUWw0K0dEcDVXUjBaU0x2WmlpRld2cHliYjBld1RvRWx6M0RjZlJaNkFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODcwOTY3CWZpbGU6TWljcm9zb2Z0LldlYlZpZXcyLkZpeGVkVmVyc2lvblJ1bnRpbWUuMTU4LjAuNDM3MC42MS54NjQuY2FiCkQ2Mmc3Z240blppYXBKTFVPRCswSi9UYkd6eGdyRDd4RlpPQnhWNUlpdGVGZWJ6UlcwbnVnZjVhUkRkSnZRZWgweU4zd3l4MVhtblJCdXg2dndxS0JnPT0K"
+    }
+  },
+  "installer": {
+    "windows-x86_64": {
+      "app": {
+        "name": "Navegador de piap_0.5.6_x64-setup.exe",
+        "url": "https://models.piap.io/navegador/archivos/1fa247caf08fd77298f6a002f44002e53beb9984e18e11aed8db3e258b924331/piap-browser-0.5.6-rc1-windows-x64-update.exe",
+        "size": 32972044,
+        "sha256": "1fa247caf08fd77298f6a002f44002e53beb9984e18e11aed8db3e258b924331",
+        "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUktaemoyUUdSM1JrTUYzY215d2drem53UEUyejA3Z2FySEFVMnBua2RFejFHZjBrWU04d3RMUllFUG45cG12b1Vwa2xhQzJjTWxJaE5Ga3c4YSt3cUJZWVZGcjQzZFFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODY5NzA5CWZpbGU6TmF2ZWdhZG9yIGRlIHBpYXBfMC41LjZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS42CmV0elMzckNoTXdmb2pGdlA0OWgxTTlVbFFBTHkzQ251L1JGZldVWTV4dThMazRyanhSQTlIc1RsTFRVOS91WXRsRkNXRGt2TE1PR2pGRm9CMnRpd0RnPT0K",
+        "source": "https://github.com/piap-io/piap-releases/releases/download/browser-v0.5.6-rc1/piap-browser-0.5.6-rc1-windows-x64-update.exe"
+      },
+      "engine": {
+        "name": "piap-motor-158.0.4370.61-x64.tar.xz",
+        "url": "https://models.piap.io/navegador/archivos/73a612ae1a062973dd6d7d7a5459654c886e104d03adab2c37e40353b0428951/piap-motor-158.0.4370.61-x64.tar.xz",
+        "size": 305542764,
+        "sha256": "73a612ae1a062973dd6d7d7a5459654c886e104d03adab2c37e40353b0428951",
+        "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUktaemoyUUdSM1FJN25mYXpuanhURHY2WXQ2SzlVRlBmN3lER2dDb1FpWFplbmtyL1d2SXJqMWpxenhwQmdDTWszTXBqdERUanVEQXd2YmhJempRQ05lKzJzMVptZVFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODcwOTY1CWZpbGU6cGlhcC1tb3Rvci0xNTguMC40MzcwLjYxLXg2NC50YXIueHoKVUpWTzN0ZUVicmgxN2wwbGwrL2lFaEFrditMc0RqZXN4dG9xN3BWV1Z3SUVEdkFGOFQrTEdoRENNRWtvdDZzcFIranFMbXFBTkNKSWprc1NvZHp6RGc9PQo=",
+        "source": "https://github.com/piap-io/piap-releases/releases/download/browser-v0.5.6-rc1/piap-motor-158.0.4370.61-x64.tar.xz",
+        "version": "158.0.4370.61",
+        "format": "tar.xz",
+        "unpacked_size": 991506725
+      }
+    }
+  },
+  "downloads": [
+    {
+      "name": "piap-browser-0.5.6-rc1-windows-x64-setup.exe",
+      "url": "https://github.com/piap-io/piap-releases/releases/download/browser-v0.5.6-rc1/piap-browser-0.5.6-rc1-windows-x64-setup.exe",
+      "size": 361437240,
+      "sha256": "e4511bc6dc17571a47ad856adfc55648a6719d9804de66f2dd70d30db35cb3f4"
+    },
+    {
+      "name": "piap-browser-0.5.6-rc1-windows-x64-online-setup.exe",
+      "url": "https://github.com/piap-io/piap-releases/releases/download/browser-v0.5.6-rc1/piap-browser-0.5.6-rc1-windows-x64-online-setup.exe",
+      "size": 494080,
+      "sha256": "242a1b53a201f94c4505a92bc4c12f8f2740cab99675226e88b7ed33be1bc7b8"
+    }
+  ]
+}
