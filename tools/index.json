@@ -127,6 +127,38 @@
       "size": 3296256,
       "sha256": "09484878ab4b909553425baef5d636179c6da1fce1bd3de52d379404439ceef8",
       "source": "https://github.com/piap-io/piap-releases/releases/download/tools-piap.ops.sre-0.4.0/piap.ops.sre-0.4.0-linux-amd64.piap"
+    },
+    {
+      "id": "piap.ops.sre",
+      "version": "0.5.0",
+      "name": "piap.ops.sre-0.5.0-windows-amd64.piap",
+      "size": 3419136,
+      "sha256": "9125ef852c12b85483fba750e96dfbd583a93b9dd73f321ef4cfe65e11c390ac",
+      "source": "https://github.com/piap-io/piap-releases/releases/download/tools-piap.ops.sre-0.5.0/piap.ops.sre-0.5.0-windows-amd64.piap"
+    },
+    {
+      "id": "piap.ops.sre",
+      "version": "0.5.0",
+      "name": "piap.ops.sre-0.5.0-darwin-arm64.piap",
+      "size": 3078144,
+      "sha256": "e0fe6a40cc81e74aa4ae200f9885ab1293049955afbe8aaa8df017b8b5df9526",
+      "source": "https://github.com/piap-io/piap-releases/releases/download/tools-piap.ops.sre-0.5.0/piap.ops.sre-0.5.0-darwin-arm64.piap"
+    },
+    {
+      "id": "piap.ops.sre",
+      "version": "0.5.0",
+      "name": "piap.ops.sre-0.5.0-darwin-amd64.piap",
+      "size": 3342848,
+      "sha256": "9226985edc72cfe740b0a8e7280aeb2e5874738b0468fbe3d1caf950d13afb95",
+      "source": "https://github.com/piap-io/piap-releases/releases/download/tools-piap.ops.sre-0.5.0/piap.ops.sre-0.5.0-darwin-amd64.piap"
+    },
+    {
+      "id": "piap.ops.sre",
+      "version": "0.5.0",
+      "name": "piap.ops.sre-0.5.0-linux-amd64.piap",
+      "size": 3300352,
+      "sha256": "b580d4b8c7630e96331039b3a1140786221bb1e329e741cc6ab077f4ca3cfd52",
+      "source": "https://github.com/piap-io/piap-releases/releases/download/tools-piap.ops.sre-0.5.0/piap.ops.sre-0.5.0-linux-amd64.piap"
     }
   ]
 }
