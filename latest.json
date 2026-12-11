@@ -1,6 +1,6 @@
 {
-  "version": "0.1.0-rc19",
-  "published_at": "2026-12-06T08:15:33+00:00",
+  "version": "0.1.0-rc20",
+  "published_at": "2026-12-11T04:20:33+00:00",
   "page": "https://github.com/piap-io/piap-releases/releases",
   "assets": [
     {
@@ -8,9 +8,9 @@
       "arch": "x64",
       "kind": "zip con piap.exe",
       "name": "piap-Windows-x64.zip",
-      "url": "https://github.com/piap-io/piap-releases/releases/download/v0.1.0-rc19/piap-Windows-x64.zip",
-      "size": 78035129,
-      "sha256": "69f1ba29e11edd3ae2ff468ca2f6d690b5acb75d2d42e0e5f4a9b44a3d43bdf0",
+      "url": "https://github.com/piap-io/piap-releases/releases/download/v0.1.0-rc20/piap-Windows-x64.zip",
+      "size": 80803011,
+      "sha256": "724f2e2783e97a3d37ff4f9670d7e06f8aa57ada98a85fa6bbd9195d83109834",
       "signed": false
     },
     {
@@ -18,9 +18,9 @@
       "arch": "arm64",
       "kind": "zip con piap.exe",
       "name": "piap-Windows-arm64.zip",
-      "url": "https://github.com/piap-io/piap-releases/releases/download/v0.1.0-rc19/piap-Windows-arm64.zip",
-      "size": 76955646,
-      "sha256": "218d22379f98bbe8d6ac34ba0c1fb3155c4d0d7f87258a01f084578df32bdd13",
+      "url": "https://github.com/piap-io/piap-releases/releases/download/v0.1.0-rc20/piap-Windows-arm64.zip",
+      "size": 79286916,
+      "sha256": "55a247ed0e3a994c6379a3622da3167fd653ad96e8927dd998ebefbd3878a908",
       "signed": false
     },
     {
@@ -28,9 +28,9 @@
       "arch": "arm64",
       "kind": "app .zip (Apple Silicon)",
       "name": "piap-macOS-arm64.zip",
-      "url": "https://github.com/piap-io/piap-releases/releases/download/v0.1.0-rc19/piap-macOS-arm64.zip",
-      "size": 69352945,
-      "sha256": "c7274b9ad2d93325f9022be4f2d0a35c6a490a3a2c97d81ce2ea1ea161d26369",
+      "url": "https://github.com/piap-io/piap-releases/releases/download/v0.1.0-rc20/piap-macOS-arm64.zip",
+      "size": 75753157,
+      "sha256": "d4bf944a44ca88b896e967e0bc68ac39d0474f51c341200b200fad0e1cda41eb",
       "signed": false
     },
     {
@@ -38,9 +38,9 @@
       "arch": "x64",
       "kind": "app .zip (Intel)",
       "name": "piap-macOS-intel.zip",
-      "url": "https://github.com/piap-io/piap-releases/releases/download/v0.1.0-rc19/piap-macOS-intel.zip",
-      "size": 76405775,
-      "sha256": "ea73509c3aa92996a77deafda6db0972bf36cf67e7c57b5b0199268d1d194ca5",
+      "url": "https://github.com/piap-io/piap-releases/releases/download/v0.1.0-rc20/piap-macOS-intel.zip",
+      "size": 83754293,
+      "sha256": "c35eb6116dcdb8a52a64f50e65cafe721a12fee241465ee91eb18cdd12bb4904",
       "signed": false
     },
     {
@@ -48,9 +48,9 @@
       "arch": "x64",
       "kind": "AppImage (requiere WebKitGTK 4.1)",
       "name": "piap.AppImage",
-      "url": "https://github.com/piap-io/piap-releases/releases/download/v0.1.0-rc19/piap.AppImage",
-      "size": 80046584,
-      "sha256": "f06dcc20536a3cf147d966ab99afa70a1452ecf31cdca2c13091fcf2639adc68",
+      "url": "https://github.com/piap-io/piap-releases/releases/download/v0.1.0-rc20/piap.AppImage",
+      "size": 82999800,
+      "sha256": "a2e7503149ac39e7f0def5ec1b40b5b35eb13a2a2e1365d1042711ca2134b3ff",
       "signed": false
     },
     {
@@ -58,9 +58,9 @@
       "arch": "x64",
       "kind": "paquete .deb (Debian/Ubuntu)",
       "name": "piap_amd64.deb",
-      "url": "https://github.com/piap-io/piap-releases/releases/download/v0.1.0-rc19/piap_amd64.deb",
-      "size": 66692532,
-      "sha256": "ab118764545362065235d1353d922b61b377ed25a2fd33bc72ee9c1a5d818afc",
+      "url": "https://github.com/piap-io/piap-releases/releases/download/v0.1.0-rc20/piap_amd64.deb",
+      "size": 69181400,
+      "sha256": "f3915b15614cf9c11fff1679034a4db8fb8729113b6c32cb3da91b205541cf88",
       "signed": false
     },
     {
@@ -68,9 +68,9 @@
       "arch": "x64",
       "kind": "paquete .rpm (Fedora/RHEL/openSUSE)",
       "name": "piap.x86_64.rpm",
-      "url": "https://github.com/piap-io/piap-releases/releases/download/v0.1.0-rc19/piap.x86_64.rpm",
-      "size": 84614791,
-      "sha256": "89f4dc2c5de3a2e90db4f268749c7188f79b24dfa18663bd4f205c57750a1ada",
+      "url": "https://github.com/piap-io/piap-releases/releases/download/v0.1.0-rc20/piap.x86_64.rpm",
+      "size": 87579901,
+      "sha256": "f5847b6817d51926433eb8efdf91551da9e8594a4c3a5f1b16435e2fe501a13c",
       "signed": false
     }
   ]
