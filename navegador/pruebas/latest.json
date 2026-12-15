@@ -1,31 +1,31 @@
 {
-  "version": "0.5.10-rc.28",
-  "notes": "Navegador de piap 0.5.10-rc28",
-  "pub_date": "2026-12-15T19:36:19Z",
+  "version": "0.5.10-rc.29",
+  "notes": "Navegador de piap 0.5.10-rc29",
+  "pub_date": "2026-12-15T21:05:28Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/piap-io/piap-releases/releases/download/browser-v0.5.10-rc28/piap-browser-0.5.10-rc28-windows-x64-update.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUktaemoyUUdSM1pYRHd1TUJOU0ZSd29CVFh6TVlJSExOTEl6Qy85SE9ZdFhRQjdSb3REWGp4SXJjZ2FKK3JnUy85YnpVTFIyaVNuckppR3BqKytEZjArU3hmVXkxOGdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzYzMzQxCWZpbGU6TmF2ZWdhZG9yIGRlIHBpYXBfMC41LjEwLXJjLjI4X3g2NC1zZXR1cC5leGUKR0NrVkUranc1cjVpaFltMDhPSldIUnE1OU5sZGZtNXM0dy96dkhBb2FpK2dLemdhaGdFRW9zQm11eUZZVUQ2NkYzd0lvSE8xbXBHWnliV2FHTG96Q1E9PQo="
+      "url": "https://github.com/piap-io/piap-releases/releases/download/browser-v0.5.10-rc29/piap-browser-0.5.10-rc29-windows-x64-update.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUktaemoyUUdSM2FNV0cwNmFPL2pIT3RtN2d2WjR6c2dsSjA3QmRPNFU0cDFhWWFQbG1IWHBiS2xzS1V1SExDMi94TnE0QVNiQmh4amYrOVBQZWRiWXBWNjUwSHU4c0FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzY4Njc0CWZpbGU6TmF2ZWdhZG9yIGRlIHBpYXBfMC41LjEwLXJjLjI5X3g2NC1zZXR1cC5leGUKS1VOeU12TnYzeGgyRldRWjQyOFpKbjV6MHd0YTVZbFFRQ1M2WlVQRVRIK1JDVS9tY2VsUWdDMGNLMGtsaWtrYUZQRmY4d1htYmlTM3ZjOUdubUdIQkE9PQo="
     },
     "linux-x86_64": {
-      "url": "https://github.com/piap-io/piap-releases/releases/download/browser-v0.5.10-rc28/piap-browser-0.5.10-rc28-linux-x64.AppImage",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUktaemoyUUdSM2RrNmdGSGFkRkZnMEFWU0NScWVjbHphV0paVGFBTGJsVG5MVmZhSDRBZHBKWURwVXkyVHNxMGM2dVEraUpHdDhLZ2NVUDRnZkhET3g4YzJEQUVmQ0FJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzYzMzQxCWZpbGU6TmF2ZWdhZG9yIGRlIHBpYXBfMC41LjEwLXJjLjI4X2FtZDY0LkFwcEltYWdlClppZnVmQTR6bHpseHAyYXpEQ2NLcjdtYXh5QkRHemRpWUtkWkdSQjRBUUlGeGxJRHZNUkxKV1BhS1JiaWl5eTJSb2hLQ1NCWkwwcyt2a0lnU0NVd0NRPT0K"
+      "url": "https://github.com/piap-io/piap-releases/releases/download/browser-v0.5.10-rc29/piap-browser-0.5.10-rc29-linux-x64.AppImage",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUktaemoyUUdSM2RGM0t4MEdUL0o2UUd0Z3BLZW9WdmhEcDNJaEJkeno3d2tWeW5xT0tZQzFaUTRWZ2I5bXVzZkpzUWlRT2RZNmE4UUdOcVYxRXl5T284MGxLVHA2cEFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzY4Njc1CWZpbGU6TmF2ZWdhZG9yIGRlIHBpYXBfMC41LjEwLXJjLjI5X2FtZDY0LkFwcEltYWdlClE5UWNqQlZ3REFSbU1yeGRFUmEzVDlJTVVuWUZPOVpUU0IyTWVRc2VpZlFDVXNBdDMrVzIyTzluTXlhTSs5cE9RR3lqaWpwdngvNlh2QWcwL2FoQkFnPT0K"
     },
     "linux-x86_64-appimage": {
-      "url": "https://github.com/piap-io/piap-releases/releases/download/browser-v0.5.10-rc28/piap-browser-0.5.10-rc28-linux-x64.AppImage",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUktaemoyUUdSM2RrNmdGSGFkRkZnMEFWU0NScWVjbHphV0paVGFBTGJsVG5MVmZhSDRBZHBKWURwVXkyVHNxMGM2dVEraUpHdDhLZ2NVUDRnZkhET3g4YzJEQUVmQ0FJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzYzMzQxCWZpbGU6TmF2ZWdhZG9yIGRlIHBpYXBfMC41LjEwLXJjLjI4X2FtZDY0LkFwcEltYWdlClppZnVmQTR6bHpseHAyYXpEQ2NLcjdtYXh5QkRHemRpWUtkWkdSQjRBUUlGeGxJRHZNUkxKV1BhS1JiaWl5eTJSb2hLQ1NCWkwwcyt2a0lnU0NVd0NRPT0K"
+      "url": "https://github.com/piap-io/piap-releases/releases/download/browser-v0.5.10-rc29/piap-browser-0.5.10-rc29-linux-x64.AppImage",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUktaemoyUUdSM2RGM0t4MEdUL0o2UUd0Z3BLZW9WdmhEcDNJaEJkeno3d2tWeW5xT0tZQzFaUTRWZ2I5bXVzZkpzUWlRT2RZNmE4UUdOcVYxRXl5T284MGxLVHA2cEFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzY4Njc1CWZpbGU6TmF2ZWdhZG9yIGRlIHBpYXBfMC41LjEwLXJjLjI5X2FtZDY0LkFwcEltYWdlClE5UWNqQlZ3REFSbU1yeGRFUmEzVDlJTVVuWUZPOVpUU0IyTWVRc2VpZlFDVXNBdDMrVzIyTzluTXlhTSs5cE9RR3lqaWpwdngvNlh2QWcwL2FoQkFnPT0K"
     },
     "linux-x86_64-deb": {
-      "url": "https://github.com/piap-io/piap-releases/releases/download/browser-v0.5.10-rc28/piap-browser-0.5.10-rc28-linux-x64.deb",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUktaemoyUUdSM1hzeVBFMzFUdmNmOEhsK0JZN0hrc09xbmFGTktKRy9UU3VhT1UvS2JiNnd2c3NBTDRES2EyejNYTzBSbE1aaklpVTB1MnVVaFlGc1hmUDA3dEU3cXdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzYzMzQyCWZpbGU6TmF2ZWdhZG9yIGRlIHBpYXBfMC41LjEwLXJjLjI4X2FtZDY0LmRlYgpEK05YbTVkK0JBcjRNRCtER1M1eHRGRFlqeDUvdjh4dVl1eGxWZWttbCtJMXVKUTN1ZmlaaTNQaEVBdWVSdlZrbE8yM09VNnNKd2NvSUo0SStWUFRCUT09Cg=="
+      "url": "https://github.com/piap-io/piap-releases/releases/download/browser-v0.5.10-rc29/piap-browser-0.5.10-rc29-linux-x64.deb",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUktaemoyUUdSM2V0K2FCaWhDR2tuU3dqWVBPck91aG1lZ25tbjhrU0ZWTzFYR1NBRFF4bU9BaGt5SG9GSkh6TDNZVG43NTU0VXZrMHRSYlJ4Q3FxTWl2U0YydnVPVlFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzY4Njc2CWZpbGU6TmF2ZWdhZG9yIGRlIHBpYXBfMC41LjEwLXJjLjI5X2FtZDY0LmRlYgpkVEhPM1RURXZTZUIrTW1MNHdMdVNrb3N2bTZjM3Vmb3N5Z2JRZC93b1Zlcmp3c3ZaNGpOR1dUMVlxOXF1a1Z4aThlYWZ4NnVWRnkwVzNWSG50TkpCQT09Cg=="
     },
     "darwin-aarch64": {
-      "url": "https://github.com/piap-io/piap-releases/releases/download/browser-v0.5.10-rc28/piap-browser-0.5.10-rc28-macos-arm64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUktaemoyUUdSM2V5Q0RPVy9Cdmdwbm0zWUthdUFBQWdDdEhVQ0V3eFliUWtYeDExQTgzS0RPYW9lWlh3Qy9wUEJCTmwvd0k2QmE5MXNGbEYwNUJVczgyYkdVUmhhUVFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzYzMzQzCWZpbGU6cGlhcC1icm93c2VyLTAuNS4xMC1yYzI4LW1hY29zLWFybTY0LmFwcC50YXIuZ3oKVW55NHhzSTdYWDZ6NmxOWTRIa0dlT3FUZ3lNaFFQYnNnRlFJYlRrR1hDbjV1NjNQK0lxR1BucTlVU3A4dU03TWJ2Yjh1My9tNjNwUzBYVHBqMWF5RFE9PQo="
+      "url": "https://github.com/piap-io/piap-releases/releases/download/browser-v0.5.10-rc29/piap-browser-0.5.10-rc29-macos-arm64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUktaemoyUUdSM1cwUGdLYzhISUJsMFdtZEpkeXNzMDVYTkVpL1hsZnM0bXkwWS91S2dUQWNHc0FwcGZNWjNBNVNNRzhiVFVQUjJwcXRhZ1ROOXhHdERhb0NTdEN0QlFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzY4Njc3CWZpbGU6cGlhcC1icm93c2VyLTAuNS4xMC1yYzI5LW1hY29zLWFybTY0LmFwcC50YXIuZ3oKMzIyVUlmeExQTlVCNG0zQlhxUGdNUVZHRHlEOWxHWTBDNnllbTlwd0MxM21QSEVPM2lXS0xxcC81SENlT2lrVzlvL2ErM3lEU3NyMGx3RlgzNHMwRFE9PQo="
     },
     "darwin-x86_64": {
-      "url": "https://github.com/piap-io/piap-releases/releases/download/browser-v0.5.10-rc28/piap-browser-0.5.10-rc28-macos-x64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUktaemoyUUdSM2FzQ0g2akFLTTloS2NIa2VPdHhDM0ZzSFpuT1I4d0pPbkp4SXl5UHUvSGNJR3JYZXJDcWhQTkJYSDFxcVVpbElwS242VHIzc1JsS2FhRzRFUlZPNUFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzYzMzQ0CWZpbGU6cGlhcC1icm93c2VyLTAuNS4xMC1yYzI4LW1hY29zLXg2NC5hcHAudGFyLmd6CnBrWEJveGxVSjA1cm5pZ25ETUR2RTZLcXZrRmNQbHBjNUN4YUFyTUROM2cycHlXUm9WaWpURm40RlZiNkpsOTgySGNzODdGUjdvVmxyY29YUXVtbkRnPT0K"
+      "url": "https://github.com/piap-io/piap-releases/releases/download/browser-v0.5.10-rc29/piap-browser-0.5.10-rc29-macos-x64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUktaemoyUUdSM1hOQ2JFV3hZMGhWUm1GeFhTdTEwZlJFbmZJbXprd1VkSURDVlJzRW1yVXRxQUdzNGJoemtWZlBVZjhkRFFoWlVzOUhDVExqMWVFNmJ6VE95Z1Fpc0FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzY4Njc4CWZpbGU6cGlhcC1icm93c2VyLTAuNS4xMC1yYzI5LW1hY29zLXg2NC5hcHAudGFyLmd6CmZac292WjVnT3FrdndXY00zTlBrRHBqdGtsV3dHK2NDSVNGMDU3R2FuMnVocFV1dFNvVXNJbGRVUjFFclFjYTB2WG1GZ2dXOFU2VGdESnBpUjdBbkJ3PT0K"
     }
   },
   "engine": {
@@ -40,12 +40,12 @@
   "installer": {
     "windows-x86_64": {
       "app": {
-        "name": "Navegador de piap_0.5.10-rc.28_x64-setup.exe",
-        "url": "https://models.piap.io/navegador/archivos/afa46b7eac0a0b31c5ff8873a4b1506f890bd7440a9f77b3c79ca7ef010a1800/piap-browser-0.5.10-rc28-windows-x64-update.exe",
-        "size": 34705968,
-        "sha256": "afa46b7eac0a0b31c5ff8873a4b1506f890bd7440a9f77b3c79ca7ef010a1800",
-        "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUktaemoyUUdSM1pYRHd1TUJOU0ZSd29CVFh6TVlJSExOTEl6Qy85SE9ZdFhRQjdSb3REWGp4SXJjZ2FKK3JnUy85YnpVTFIyaVNuckppR3BqKytEZjArU3hmVXkxOGdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzYzMzQxCWZpbGU6TmF2ZWdhZG9yIGRlIHBpYXBfMC41LjEwLXJjLjI4X3g2NC1zZXR1cC5leGUKR0NrVkUranc1cjVpaFltMDhPSldIUnE1OU5sZGZtNXM0dy96dkhBb2FpK2dLemdhaGdFRW9zQm11eUZZVUQ2NkYzd0lvSE8xbXBHWnliV2FHTG96Q1E9PQo=",
-        "source": "https://github.com/piap-io/piap-releases/releases/download/browser-v0.5.10-rc28/piap-browser-0.5.10-rc28-windows-x64-update.exe"
+        "name": "Navegador de piap_0.5.10-rc.29_x64-setup.exe",
+        "url": "https://models.piap.io/navegador/archivos/dbda92cd6cafa35a2b5b237513538abc68e85ec58c55ac7953fa302d2af6b35d/piap-browser-0.5.10-rc29-windows-x64-update.exe",
+        "size": 34734975,
+        "sha256": "dbda92cd6cafa35a2b5b237513538abc68e85ec58c55ac7953fa302d2af6b35d",
+        "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUktaemoyUUdSM2FNV0cwNmFPL2pIT3RtN2d2WjR6c2dsSjA3QmRPNFU0cDFhWWFQbG1IWHBiS2xzS1V1SExDMi94TnE0QVNiQmh4amYrOVBQZWRiWXBWNjUwSHU4c0FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzY4Njc0CWZpbGU6TmF2ZWdhZG9yIGRlIHBpYXBfMC41LjEwLXJjLjI5X3g2NC1zZXR1cC5leGUKS1VOeU12TnYzeGgyRldRWjQyOFpKbjV6MHd0YTVZbFFRQ1M2WlVQRVRIK1JDVS9tY2VsUWdDMGNLMGtsaWtrYUZQRmY4d1htYmlTM3ZjOUdubUdIQkE9PQo=",
+        "source": "https://github.com/piap-io/piap-releases/releases/download/browser-v0.5.10-rc29/piap-browser-0.5.10-rc29-windows-x64-update.exe"
       },
       "engine": {
         "name": "piap-motor-158.0.4370.61-x64.tar.xz",
@@ -53,7 +53,7 @@
         "size": 305542764,
         "sha256": "73a612ae1a062973dd6d7d7a5459654c886e104d03adab2c37e40353b0428951",
         "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUktaemoyUUdSM1FJN25mYXpuanhURHY2WXQ2SzlVRlBmN3lER2dDb1FpWFplbmtyL1d2SXJqMWpxenhwQmdDTWszTXBqdERUanVEQXd2YmhJempRQ05lKzJzMVptZVFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODcwOTY1CWZpbGU6cGlhcC1tb3Rvci0xNTguMC40MzcwLjYxLXg2NC50YXIueHoKVUpWTzN0ZUVicmgxN2wwbGwrL2lFaEFrditMc0RqZXN4dG9xN3BWV1Z3SUVEdkFGOFQrTEdoRENNRWtvdDZzcFIranFMbXFBTkNKSWprc1NvZHp6RGc9PQo=",
-        "source": "https://github.com/piap-io/piap-releases/releases/download/browser-v0.5.10-rc28/piap-motor-158.0.4370.61-x64.tar.xz",
+        "source": "https://github.com/piap-io/piap-releases/releases/download/browser-v0.5.10-rc29/piap-motor-158.0.4370.61-x64.tar.xz",
         "version": "158.0.4370.61",
         "format": "tar.xz",
         "unpacked_size": 991506725
@@ -62,64 +62,64 @@
   },
   "downloads": [
     {
-      "name": "piap-browser-0.5.10-rc28-Windows-x64-pequeno.zip",
-      "url": "https://github.com/piap-io/piap-releases/releases/download/browser-v0.5.10-rc28/piap-browser-0.5.10-rc28-Windows-x64-pequeno.zip",
-      "size": 271973,
-      "sha256": "f191a8a7fb2862354347135dc35eaf48f39718f0d678c5c6437545c3a988d25a"
+      "name": "piap-browser-0.5.10-rc29-Windows-x64-pequeno.zip",
+      "url": "https://github.com/piap-io/piap-releases/releases/download/browser-v0.5.10-rc29/piap-browser-0.5.10-rc29-Windows-x64-pequeno.zip",
+      "size": 271972,
+      "sha256": "2eb6a72bc4ea2685d2ce9f0512e2d56efa0412345bc101cb316b35bd2c15bdfe"
     },
     {
-      "name": "piap-browser-0.5.10-rc28-Windows-x64.zip",
-      "url": "https://github.com/piap-io/piap-releases/releases/download/browser-v0.5.10-rc28/piap-browser-0.5.10-rc28-Windows-x64.zip",
-      "size": 363464483,
-      "sha256": "044ccb19823eb92d50d06e224c514df68eeea4fa8d1f8addaadcc1e23636b959"
+      "name": "piap-browser-0.5.10-rc29-Windows-x64.zip",
+      "url": "https://github.com/piap-io/piap-releases/releases/download/browser-v0.5.10-rc29/piap-browser-0.5.10-rc29-Windows-x64.zip",
+      "size": 363411744,
+      "sha256": "01b87b52459e4a0ba6b7eb3c72544623a0ce94e38e0a7ff4c2a730c9f8179507"
     },
     {
-      "name": "piap-browser-0.5.10-rc28-windows-x64-setup.exe",
-      "url": "https://github.com/piap-io/piap-releases/releases/download/browser-v0.5.10-rc28/piap-browser-0.5.10-rc28-windows-x64-setup.exe",
-      "size": 363402037,
-      "sha256": "6db10610232a50ac10efb7a495d97a2a3d7fc2b485beb284b8528867af6b3db1"
+      "name": "piap-browser-0.5.10-rc29-windows-x64-setup.exe",
+      "url": "https://github.com/piap-io/piap-releases/releases/download/browser-v0.5.10-rc29/piap-browser-0.5.10-rc29-windows-x64-setup.exe",
+      "size": 363349308,
+      "sha256": "8aefaa11ef2581a783b24265ed9e4049ec6a3a562a81fdc0a859018db822332c"
     },
     {
-      "name": "piap-browser-0.5.10-rc28-windows-x64-online-setup.exe",
-      "url": "https://github.com/piap-io/piap-releases/releases/download/browser-v0.5.10-rc28/piap-browser-0.5.10-rc28-windows-x64-online-setup.exe",
+      "name": "piap-browser-0.5.10-rc29-windows-x64-online-setup.exe",
+      "url": "https://github.com/piap-io/piap-releases/releases/download/browser-v0.5.10-rc29/piap-browser-0.5.10-rc29-windows-x64-online-setup.exe",
       "size": 493568,
-      "sha256": "e369c4635a69ef07b7bed577fc99c2d0b143612ee52c0cc610cd08d534b184a5"
+      "sha256": "faca45bc56f870512b528bf2fc07cea2276476f7bbda82fb5d183f0d9d8facb0"
     },
     {
-      "name": "piap-browser-0.5.10-rc28-macos-arm64.dmg",
-      "url": "https://github.com/piap-io/piap-releases/releases/download/browser-v0.5.10-rc28/piap-browser-0.5.10-rc28-macos-arm64.dmg",
-      "size": 49133234,
-      "sha256": "d1b4430e15c5bac2f8c72035e99842be478bdfaf5adc542a8b7e8c91bb4d8aa0"
+      "name": "piap-browser-0.5.10-rc29-macos-arm64.dmg",
+      "url": "https://github.com/piap-io/piap-releases/releases/download/browser-v0.5.10-rc29/piap-browser-0.5.10-rc29-macos-arm64.dmg",
+      "size": 49172474,
+      "sha256": "d87f9b0729cc47043263966d51643bd2b7df2aeed48810f8bf1df8746065d658"
     },
     {
-      "name": "piap-browser-0.5.10-rc28-macos-x64.dmg",
-      "url": "https://github.com/piap-io/piap-releases/releases/download/browser-v0.5.10-rc28/piap-browser-0.5.10-rc28-macos-x64.dmg",
-      "size": 53786313,
-      "sha256": "4c227693b053a9e07d0b1eafddaca4427047f00fc62c6e46019965e98def850f"
+      "name": "piap-browser-0.5.10-rc29-macos-x64.dmg",
+      "url": "https://github.com/piap-io/piap-releases/releases/download/browser-v0.5.10-rc29/piap-browser-0.5.10-rc29-macos-x64.dmg",
+      "size": 53865223,
+      "sha256": "b948886e331916d185423c2e79ff13f7d07363a1d7dcfb18127b77fcf8f45090"
     },
     {
-      "name": "piap-browser-0.5.10-rc28-macOS-arm64.zip",
-      "url": "https://github.com/piap-io/piap-releases/releases/download/browser-v0.5.10-rc28/piap-browser-0.5.10-rc28-macOS-arm64.zip",
-      "size": 47368393,
-      "sha256": "1c7b409ae4f8308f3e97cae9370466c02f70d0512771318b33ebc1bdfb6f0ad3"
+      "name": "piap-browser-0.5.10-rc29-macOS-arm64.zip",
+      "url": "https://github.com/piap-io/piap-releases/releases/download/browser-v0.5.10-rc29/piap-browser-0.5.10-rc29-macOS-arm64.zip",
+      "size": 47403256,
+      "sha256": "a5e28724c1bd2a7bbb4456f13e6a27fbd13616da127e6e0e880241fb6c30bd50"
     },
     {
-      "name": "piap-browser-0.5.10-rc28-macOS-intel.zip",
-      "url": "https://github.com/piap-io/piap-releases/releases/download/browser-v0.5.10-rc28/piap-browser-0.5.10-rc28-macOS-intel.zip",
-      "size": 52014177,
-      "sha256": "19996f58a2593214df1a6fcb608bfca5cf7497f5172f321a075e70ddb69b5c43"
+      "name": "piap-browser-0.5.10-rc29-macOS-intel.zip",
+      "url": "https://github.com/piap-io/piap-releases/releases/download/browser-v0.5.10-rc29/piap-browser-0.5.10-rc29-macOS-intel.zip",
+      "size": 52093889,
+      "sha256": "3554b0cd8fce8bb249ca2a73b1ae131ee4d6a4dae5d6bba8c1aced8268e502ba"
     },
     {
-      "name": "piap-browser-0.5.10-rc28-linux-x64.deb",
-      "url": "https://github.com/piap-io/piap-releases/releases/download/browser-v0.5.10-rc28/piap-browser-0.5.10-rc28-linux-x64.deb",
-      "size": 47985500,
-      "sha256": "b3096deeb5283e5aeea07c04c33ac4da59c065a090a62d6ab49266fe3d56b3d7"
+      "name": "piap-browser-0.5.10-rc29-linux-x64.deb",
+      "url": "https://github.com/piap-io/piap-releases/releases/download/browser-v0.5.10-rc29/piap-browser-0.5.10-rc29-linux-x64.deb",
+      "size": 48026270,
+      "sha256": "17d7bf2b82c0c84bc85e9af1114a55352ba705e9e7c9aa962d722d94b8c089d2"
     },
     {
-      "name": "piap-browser-0.5.10-rc28-linux-x64.AppImage",
-      "url": "https://github.com/piap-io/piap-releases/releases/download/browser-v0.5.10-rc28/piap-browser-0.5.10-rc28-linux-x64.AppImage",
-      "size": 139127288,
-      "sha256": "725937552ee20f02b97e80c7884653c6b6b9fd5b70e47c44511bb060d8b4c4b8"
+      "name": "piap-browser-0.5.10-rc29-linux-x64.AppImage",
+      "url": "https://github.com/piap-io/piap-releases/releases/download/browser-v0.5.10-rc29/piap-browser-0.5.10-rc29-linux-x64.AppImage",
+      "size": 139155960,
+      "sha256": "f6e3cc7729d3b5642c437016282708a85d71f2708c7723f87ac7bda5533a7c33"
     }
   ]
 }
