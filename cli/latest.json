@@ -1,36 +1,36 @@
 {
-  "version": "0.1.0-rc1",
-  "pub_date": "2026-12-11T02:15:00Z",
+  "version": "0.2.0-rc2",
+  "pub_date": "2026-12-17T03:19:52Z",
   "downloads": [
     {
-      "name": "piap-cli-0.1.0-rc1-darwin-amd64.tar.gz",
-      "url": "https://github.com/piap-io/piap-releases/releases/download/cli-v0.1.0-rc1/piap-cli-0.1.0-rc1-darwin-amd64.tar.gz",
-      "size": 7468897,
-      "sha256": "993f2c9a04be3355a4b22b74e9215b4f85f3a68964dfc7fb04c497383118b677"
+      "name": "piap-cli-0.2.0-rc2-darwin-amd64.tar.gz",
+      "url": "https://github.com/piap-io/piap-releases/releases/download/cli-v0.2.0-rc2/piap-cli-0.2.0-rc2-darwin-amd64.tar.gz",
+      "size": 14162177,
+      "sha256": "e32db9afee2bd4c1b0ab380438481b6b63ff20e9ee0a268526332bc5a833dcac"
     },
     {
-      "name": "piap-cli-0.1.0-rc1-darwin-arm64.tar.gz",
-      "url": "https://github.com/piap-io/piap-releases/releases/download/cli-v0.1.0-rc1/piap-cli-0.1.0-rc1-darwin-arm64.tar.gz",
-      "size": 6966553,
-      "sha256": "e132e4d8321100298191364d25c5df7527384f45b97fb00feaa2c7f8615cb017"
+      "name": "piap-cli-0.2.0-rc2-darwin-arm64.tar.gz",
+      "url": "https://github.com/piap-io/piap-releases/releases/download/cli-v0.2.0-rc2/piap-cli-0.2.0-rc2-darwin-arm64.tar.gz",
+      "size": 13216252,
+      "sha256": "100481bfea22ceb5ce7ad2fe627c1ca4c1978dbee225f8f8aa4afd8ec991bfae"
     },
     {
-      "name": "piap-cli-0.1.0-rc1-linux-amd64.tar.gz",
-      "url": "https://github.com/piap-io/piap-releases/releases/download/cli-v0.1.0-rc1/piap-cli-0.1.0-rc1-linux-amd64.tar.gz",
-      "size": 7370935,
-      "sha256": "3bf0bab6ea5a0234070d27e025e8120796f8328074166483d3798b3311111c95"
+      "name": "piap-cli-0.2.0-rc2-linux-amd64.tar.gz",
+      "url": "https://github.com/piap-io/piap-releases/releases/download/cli-v0.2.0-rc2/piap-cli-0.2.0-rc2-linux-amd64.tar.gz",
+      "size": 13900220,
+      "sha256": "d1e6275ce3a9e74b2bc1b7e227c8b45fcbc8b0cc899697e21fa23f0d135ffaf1"
     },
     {
-      "name": "piap-cli-0.1.0-rc1-linux-arm64.tar.gz",
-      "url": "https://github.com/piap-io/piap-releases/releases/download/cli-v0.1.0-rc1/piap-cli-0.1.0-rc1-linux-arm64.tar.gz",
-      "size": 6685262,
-      "sha256": "6943e5d1906be02d7a39fa12aba18ba795e9928682f8a7f7de6d6e2307394ec9"
+      "name": "piap-cli-0.2.0-rc2-linux-arm64.tar.gz",
+      "url": "https://github.com/piap-io/piap-releases/releases/download/cli-v0.2.0-rc2/piap-cli-0.2.0-rc2-linux-arm64.tar.gz",
+      "size": 12587969,
+      "sha256": "275be79c472e88590321fd06e4347a616be7f405377856fe209fa33c5b0540e9"
     },
     {
-      "name": "piap-cli-0.1.0-rc1-windows-amd64.zip",
-      "url": "https://github.com/piap-io/piap-releases/releases/download/cli-v0.1.0-rc1/piap-cli-0.1.0-rc1-windows-amd64.zip",
-      "size": 7456359,
-      "sha256": "c2e35df429898eb7f4cc4b950a929eb54f18d798f677903b1653db8f114f03dc"
+      "name": "piap-cli-0.2.0-rc2-windows-amd64.zip",
+      "url": "https://github.com/piap-io/piap-releases/releases/download/cli-v0.2.0-rc2/piap-cli-0.2.0-rc2-windows-amd64.zip",
+      "size": 14101847,
+      "sha256": "877c670ead5b556bb878e51b1e90e97a091f6ef52a232239bcdbcc9743ef231a"
     }
   ]
 }
